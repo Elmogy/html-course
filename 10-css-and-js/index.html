@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>10 — ربط الـ CSS والـ JS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>ربط الـ CSS والـ JS</h1>
+    <p>الصفحة لوحدها مش كفاية. بنربط بيها ملف ستايل وملف سكربت من الـ <code>head</code>، وكل ملف في فولدره جنب الـ <code>index.html</code>.</p>
+
+    <h2>النتيجة</h2>
+    <div class="demo">
+      <p id="message">اضغط الزرار وشوف الكلام بيتغير.</p>
+      <button type="button" id="change">غيّر الكلام</button>
+    </div>
+    <p>الشكل اللي بتشوفه جاي من <code>style.css</code>، والكلام اللي بيتغير ده شغل <code>script.js</code>.</p>
+
+    <h2>الربط في الـ head</h2>
+    <pre><code>&lt;link rel="stylesheet" href="style.css"&gt;
+&lt;script src="script.js" defer&gt;&lt;/script&gt;</code></pre>
+
+    <h2>جوه style.css</h2>
+    <pre><code>body { font-family: Tahoma, sans-serif; background: #f7f7f5; }
+#message { font-weight: 700; }</code></pre>
+
+    <h2>جوه script.js</h2>
+    <pre><code>const button = document.getElementById("change");
+const message = document.getElementById("message");
+
+button.addEventListener("click", () =&gt; {
+  message.textContent = "تمام، الجافاسكريبت غيّر النص.";
+});</code></pre>
+
+    <div class="note"><code>defer</code> بتخلي السكربت يستنى لحد ما الـ HTML يخلص تحميل، عشان يلاقي العناصر اللي بيدور عليها. من غيرها ممكن تلاقي خطأ إن العنصر مش موجود.</div>
+
+    <h2>الملفات في الفولدر</h2>
+    <ul>
+      <li><code>index.html</code> — الهيكل.</li>
+      <li><code>style.css</code> — الشكل.</li>
+      <li><code>script.js</code> — السلوك.</li>
+    </ul>
+  </main>
+</body>
+</html>

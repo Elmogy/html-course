@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17 — meta وإتاحة الوصول</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9;margin:0;padding:2rem 1.25rem;background:#f7f7f5;color:#1c1c1c}
+main{max-width:46rem;margin:0 auto;background:#fff;padding:1.75rem;border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h1{font-size:1.5rem;margin:0 0 .5rem;line-height:1.5}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.25rem 0 .4rem}
+p{margin:.6rem 0}
+ul,ol{margin:.6rem 0;padding-inline-start:1.4rem}
+li{margin:.25rem 0}
+code{font-family:ui-monospace,Consolas,monospace;background:#f0f0ee;padding:.1rem .3rem;border-radius:4px;font-size:.92em}
+pre{background:#1f2430;color:#e8eaf0;padding:1rem;border-radius:10px;overflow-x:auto;direction:ltr;text-align:left;font-size:.88rem;line-height:1.65}
+pre code{background:none;padding:0;color:inherit;font-size:inherit}
+.note{background:#fff8e6;border-inline-start:4px solid #e0a800;padding:.75rem 1rem;border-radius:8px;margin:1.1rem 0}
+.demo{border:1px dashed #c9c9c4;border-radius:10px;padding:1rem;background:#fbfbfa}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid #d8d8d3;padding:.5rem .7rem;text-align:start}
+thead th{background:#f2f2ee}
+.skip{display:inline-block;background:#3346a0;color:#fff;padding:.3rem .7rem;border-radius:6px;text-decoration:none;font-size:.9rem}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #e0a800;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>meta وإتاحة الوصول</h1>
+<p>فيه حاجات مش بتتشاف بالعين لكن بتفرق: معلومات في الـ <code>head</code>، وتفاصيل في الـ HTML بتخلي الصفحة تنفع لكل الناس.</p>
+
+<h2>معلومات في الـ head</h2>
+<pre><code>&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;meta name="description" content="وصف قصير للصفحة بيظهر في نتايج البحث"&gt;
+&lt;title&gt;عنوان واضح للصفحة&lt;/title&gt;</code></pre>
+
+<h2>النتيجة</h2>
+<div class="demo">
+  <p><a class="skip" href="#content">تخطي للوصول للمحتوى</a></p>
+
+  <p>
+    <label for="search">بحث</label>
+    <input id="search" type="search" placeholder="اكتب كلمة">
+    <button type="button" aria-label="ابحث في الصفحة">🔍</button>
+  </p>
+
+  <p>
+    <img src="../08-images/assets/pyramid.svg" alt="هرم مبسط على خلفية صحراوية" width="120" height="75">
+    الصورة دي ليها <code>alt</code> بيوصفها.
+  </p>
+
+  <div id="content">
+    <h2>عنوان القسم</h2>
+    <p>العناوين بترتيب: <code>h1</code> بعده <code>h2</code> بعده <code>h3</code>، مش تنط من <code>h1</code> لـ <code>h4</code>.</p>
+  </div>
+
+  <p><a href="#top">لينك واضح: ارجع لفوق</a></p>
+</div>
+
+<h2>قواعد بسيطة تفرق كتير</h2>
+<table>
+  <thead><tr><th>القاعدة</th><th>ليه</th></tr></thead>
+  <tbody>
+    <tr><td>كل صورة ليها <code>alt</code></td><td>اللي مش شايف يعرف الصورة فيها إيه</td></tr>
+    <tr><td>كل حقل ليه <code>label</code></td><td>الضغط على الكلمة يوصلك للحقل</td></tr>
+    <tr><td>زرار أيقونة ليه <code>aria-label</code></td><td>يوصف الزرار اللي مفيهوش كلام</td></tr>
+    <tr><td>العناوين بترتيب</td><td>قارئ الشاشة بيعمل خريطة للصفحة منها</td></tr>
+    <tr><td><code>lang="ar"</code> على <code>html</code></td><td>النطق والترجمة يبقوا صح</td></tr>
+    <tr><td>لينك "تخطي للمحتوى"</td><td>اللي بيمشي بالكيبورد يوصل للمحتوى بسرعة</td></tr>
+  </tbody>
+</table>
+
+<div class="note">إتاحة الوصول مش رفاهية. نفس الشغل ده بيخلي الصفحة أوضح للجميع، وبيحسّن ظهورها في نتايج البحث.</div>
+
+<h2>الكيبورد</h2>
+<p>جرّب تمشي في الصفحة بـ <code>Tab</code>. كل لينك وكل حقل لازم يستقبل التركيز، ولازم تشوف إطار واضح حواليه.</p>
+</main>
+</body>
+</html>

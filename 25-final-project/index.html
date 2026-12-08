@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="مشروع نهائي لكورس HTML: صفحة كاملة بهيكل دلالي وجدول وفورم وصور.">
+  <title>المشروع النهائي — صفحة كاملة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="logo">مشروع الكورس</p>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="#about">عن المشروع</a>
+        <a href="#articles">المقالات</a>
+        <a href="#prices">الأسعار</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>صفحة كاملة بنيت في ٢٥ فيديو</h1>
+    <p class="lead">الصفحة دي فيها كل حاجة اتعلمناها: هيكل، عناصر دلالية، صورة، جدول، فورم، و data attributes.</p>
+
+    <section id="about">
+      <h2>عن المشروع</h2>
+      <p>الفكرة بسيطة: صفحة واحدة تجمع الدروس كلها في مكان واحد، وتشتغل من غير أي build ولا مكتبات.</p>
+    </section>
+
+    <div class="cols">
+      <section id="articles">
+        <h2>المقالات</h2>
+        <article>
+          <h3>إيه اللي HTML بيعمله</h3>
+          <p>بيدي معنى للمحتوى: ده عنوان، ده فقرة، دي قائمة.</p>
+        </article>
+        <article>
+          <h3>ليه العناصر الدلالية</h3>
+          <p>عشان المتصفح وقارئ الشاشة يعرفوا وظيفة كل جزء من غير تخمين.</p>
+        </article>
+      </section>
+
+      <aside>
+        <h2>على الجناب</h2>
+        <p>المحتوى الجانبي مش أساسي، وبيتحط في <code>aside</code>.</p>
+        <figure>
+          <picture>
+            <source media="(min-width: 700px)" srcset="assets/wide.svg">
+            <img src="assets/small.svg" alt="مستطيل توضيحي مكتوب عليه صورة صغيرة" width="280" height="210">
+          </picture>
+          <figcaption>صورة بـ <code>picture</code>.</figcaption>
+        </figure>
+      </aside>
+    </div>
+
+    <section id="prices">
+      <h2>الأسعار</h2>
+      <table>
+        <caption>الخطط المتاحة</caption>
+        <thead>
+          <tr>
+            <th scope="col">الخطة</th>
+            <th scope="col">السعر</th>
+            <th scope="col">ملاحظة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-plan="basic">
+            <th scope="row">أساسي</th>
+            <td>٠</td>
+            <td>كل الفيديوهات</td>
+          </tr>
+          <tr data-plan="pro">
+            <th scope="row">متقدم</th>
+            <td>١٥٠</td>
+            <td>متابعة وتمارين</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">الإجمالي</th>
+            <td colspan="2">اختار خطة واحدة</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>تواصل</h2>
+      <form action="" method="get">
+        <p>
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </p>
+        <p>
+          <label for="email">الإيميل</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </p>
+        <p>
+          <label for="plan">الخطة</label>
+          <select id="plan" name="plan">
+            <option value="basic">أساسي</option>
+            <option value="pro">متقدم</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">رسالتك</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </p>
+        <p>
+          <button type="submit" data-action="send">ابعت</button>
+        </p>
+      </form>
+    </section>
+
+    <details>
+      <summary>أسئلة متكررة</summary>
+      <p>الصفحة بتشتغل من غير إنترنت، وكل ملفاتها جوه نفس الفولدر.</p>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; ٢٠٢٦ — مشروع كورس HTML.</p>
+      <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

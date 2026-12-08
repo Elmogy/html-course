@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03 — التاجات والعناصر</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9;margin:0;padding:2rem 1.25rem;background:#f7f7f5;color:#1c1c1c}
+main{max-width:46rem;margin:0 auto;background:#fff;padding:1.75rem;border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h1{font-size:1.5rem;margin:0 0 .5rem;line-height:1.5}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.25rem 0 .4rem}
+p{margin:.6rem 0}
+ul,ol{margin:.6rem 0;padding-inline-start:1.4rem}
+li{margin:.25rem 0}
+code{font-family:ui-monospace,Consolas,monospace;background:#f0f0ee;padding:.1rem .3rem;border-radius:4px;font-size:.92em}
+pre{background:#1f2430;color:#e8eaf0;padding:1rem;border-radius:10px;overflow-x:auto;direction:ltr;text-align:left;font-size:.88rem;line-height:1.65}
+pre code{background:none;padding:0;color:inherit;font-size:inherit}
+.note{background:#fff8e6;border-inline-start:4px solid #e0a800;padding:.75rem 1rem;border-radius:8px;margin:1.1rem 0}
+.demo{border:1px dashed #c9c9c4;border-radius:10px;padding:1rem;background:#fbfbfa}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid #d8d8d3;padding:.5rem .7rem;text-align:start}
+thead th{background:#f2f2ee}
+
+</style>
+</head>
+<body>
+<main>
+<h1>التاجات والعناصر</h1>
+<p>التاج (tag) هو الاسم اللي بين قوسين زاوية. العنصر (element) هو التاج الفاتح + المحتوى + التاج القافل.</p>
+
+<pre><code>&lt;p&gt;ده عنصر&lt;/p&gt;
+ ^^^^          ^^^^
+ فاتح          قافل</code></pre>
+
+<h2>عناصر مش بتتقفل</h2>
+<p>فيه عناصر مفيهاش محتوى جواها، زي <code>br</code> و <code>img</code> و <code>hr</code>. دول اسمهم void elements ومش محتاجين تاج قافل.</p>
+
+<h2>النتيجة</h2>
+<div class="demo">
+  <p>سطر أول<br>سطر تاني بعد <code>br</code></p>
+  <hr>
+  <p>الخط اللي فوق ده <code>hr</code></p>
+  <p>كلمة <strong>مهمة</strong> وكلمة <em>بنتأكد عليها</em> وكلمة <mark>مظللة</mark>.</p>
+</div>
+
+<h2>السمات (attributes)</h2>
+<p>السمة بتدّي معلومة زيادة للعنصر، وبتتكتب جوه التاج الفاتح بالشكل <code>name="value"</code>.</p>
+<pre><code>&lt;p title="شرح يظهر لما تقف بالماوس"&gt;كلام&lt;/p&gt;
+&lt;a href="https://example.com"&gt;لينك&lt;/a&gt;
+&lt;img src="assets/pyramid.svg" alt="هرم"&gt;</code></pre>
+
+<div class="note">قاعدة واحدة تحفظها: كل تاج فتحته لازم تقفله بنفس الاسم، وبنفس الترتيب من جوه لبره. التاج اللي فتحته الأول هو اللي بيتقفل الأخير.</div>
+
+<h2>ترتيب الغلط</h2>
+<pre><code>&lt;p&gt;&lt;strong&gt;كلام&lt;/p&gt;&lt;/strong&gt;   &lt;!-- غلط --&gt;
+&lt;p&gt;&lt;strong&gt;كلام&lt;/strong&gt;&lt;/p&gt;   &lt;!-- صح --&gt;</code></pre>
+</main>
+</body>
+</html>

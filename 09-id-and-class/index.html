@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>09 — الـ id والـ class</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9;margin:0;padding:2rem 1.25rem;background:#f7f7f5;color:#1c1c1c}
+main{max-width:46rem;margin:0 auto;background:#fff;padding:1.75rem;border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h1{font-size:1.5rem;margin:0 0 .5rem;line-height:1.5}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.25rem 0 .4rem}
+p{margin:.6rem 0}
+ul,ol{margin:.6rem 0;padding-inline-start:1.4rem}
+li{margin:.25rem 0}
+code{font-family:ui-monospace,Consolas,monospace;background:#f0f0ee;padding:.1rem .3rem;border-radius:4px;font-size:.92em}
+pre{background:#1f2430;color:#e8eaf0;padding:1rem;border-radius:10px;overflow-x:auto;direction:ltr;text-align:left;font-size:.88rem;line-height:1.65}
+pre code{background:none;padding:0;color:inherit;font-size:inherit}
+.note{background:#fff8e6;border-inline-start:4px solid #e0a800;padding:.75rem 1rem;border-radius:8px;margin:1.1rem 0}
+.demo{border:1px dashed #c9c9c4;border-radius:10px;padding:1rem;background:#fbfbfa}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid #d8d8d3;padding:.5rem .7rem;text-align:start}
+thead th{background:#f2f2ee}
+.card{padding:.7rem 1rem;border:1px solid #d5d7dd;border-radius:10px;background:#fff;margin:.5rem 0}
+.card.highlight{background:#fff8e6;border-color:#e0a800}
+#special{border-color:#3346a0;border-width:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>الـ id والـ class</h1>
+<p>الاتنين سمات بتحطها على العنصر، بس وظيفتهم مختلفة. الـ <code>id</code> اسم فريد لعنصر واحد، والـ <code>class</code> اسم بيتكرر على كذا عنصر.</p>
+
+<h2>النتيجة</h2>
+<div class="demo">
+  <p class="card">كارت عادي</p>
+  <p class="card highlight">كارت عليه كلاس زيادة</p>
+  <p class="card" id="special">كارت ليه id</p>
+  <p><a href="#special">لينك يوديك للكارت اللي ليه id</a></p>
+</div>
+
+<h2>الكود</h2>
+<pre><code>&lt;p class="card"&gt;كارت عادي&lt;/p&gt;
+&lt;p class="card highlight"&gt;كارت عليه كلاس زيادة&lt;/p&gt;
+&lt;p class="card" id="special"&gt;كارت ليه id&lt;/p&gt;</code></pre>
+
+<pre><code>.card { padding: 12px; border: 1px solid #ccc; }
+.card.highlight { background: #fff8e6; }
+#special { border-color: #3346a0; }</code></pre>
+
+<table>
+  <thead><tr><th></th><th>id</th><th>class</th></tr></thead>
+  <tbody>
+    <tr><td>بيتكرر؟</td><td>لأ، مرة واحدة في الصفحة</td><td>أيوه، على أي عدد</td></tr>
+    <tr><td>بيتكتب إزاي في CSS؟</td><td><code>#special</code></td><td><code>.card</code></td></tr>
+    <tr><td>بيستخدم في إيه؟</td><td>لينك جوه الصفحة، وربط <code>label</code> بحقل، وللجافاسكريبت</td><td>تجميع عناصر ليها نفس الشكل</td></tr>
+  </tbody>
+</table>
+
+<div class="note">العنصر الواحد ممكن يبقى عليه أكتر من كلاس، مفصولين بمسافة: <code>class="card highlight"</code>. الـ <code>id</code> واحد بس.</div>
+
+<h2>ترتيب الأولويات</h2>
+<p>لو حصل تعارض، الـ <code>id</code> أقوى من الـ <code>class</code>، والـ <code>class</code> أقوى من اسم التاج. ده اسمه specificity، وهنشرحه في كورس CSS.</p>
+</main>
+</body>
+</html>

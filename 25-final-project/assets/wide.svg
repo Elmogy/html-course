@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img">
+  <rect width="1200" height="600" fill="#eef2ff"/>
+  <rect x="20" y="20" width="1160" height="560" fill="none" stroke="#3346a0" stroke-width="6" stroke-dasharray="18 12"/>
+  <text x="600" y="280" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="86" fill="#26357c">صورة عريضة</text>
+  <text x="600" y="370" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="46" fill="#3b4a8f">1200 × 600</text>
+</svg>

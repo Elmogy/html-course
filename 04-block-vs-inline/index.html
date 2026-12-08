@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04 — بلوك ولا إنلاين</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9;margin:0;padding:2rem 1.25rem;background:#f7f7f5;color:#1c1c1c}
+main{max-width:46rem;margin:0 auto;background:#fff;padding:1.75rem;border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h1{font-size:1.5rem;margin:0 0 .5rem;line-height:1.5}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.25rem 0 .4rem}
+p{margin:.6rem 0}
+ul,ol{margin:.6rem 0;padding-inline-start:1.4rem}
+li{margin:.25rem 0}
+code{font-family:ui-monospace,Consolas,monospace;background:#f0f0ee;padding:.1rem .3rem;border-radius:4px;font-size:.92em}
+pre{background:#1f2430;color:#e8eaf0;padding:1rem;border-radius:10px;overflow-x:auto;direction:ltr;text-align:left;font-size:.88rem;line-height:1.65}
+pre code{background:none;padding:0;color:inherit;font-size:inherit}
+.note{background:#fff8e6;border-inline-start:4px solid #e0a800;padding:.75rem 1rem;border-radius:8px;margin:1.1rem 0}
+.demo{border:1px dashed #c9c9c4;border-radius:10px;padding:1rem;background:#fbfbfa}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid #d8d8d3;padding:.5rem .7rem;text-align:start}
+thead th{background:#f2f2ee}
+.blk{background:#e8f0fe;border:1px solid #7aa0f0;padding:.4rem .6rem;margin:.3rem 0}
+.inl{background:#e6f7ec;border:1px solid #6bbf8a;padding:.05rem .4rem}
+</style>
+</head>
+<body>
+<main>
+<h1>بلوك ولا إنلاين</h1>
+<p>العناصر البلوك بتاخد السطر كله لوحدها، والإنلاين بتاخد قد كلامها بس وتقعد جنب اللي بعدها.</p>
+
+<h2>النتيجة</h2>
+<div class="demo">
+  <div class="blk">div — بلوك</div>
+  <div class="blk">div — بلوك</div>
+  <p>جوه السطر: <span class="inl">span</span> <span class="inl">span</span> <strong class="inl">strong</strong></p>
+</div>
+
+<h2>نفس الحاجة بالكود</h2>
+<pre><code>&lt;div&gt;div — بلوك&lt;/div&gt;
+&lt;div&gt;div — بلوك&lt;/div&gt;
+&lt;p&gt;جوه السطر: &lt;span&gt;span&lt;/span&gt; &lt;span&gt;span&lt;/span&gt;&lt;/p&gt;</code></pre>
+
+<h2>أشهر العناصر</h2>
+<table>
+  <thead><tr><th>بلوك</th><th>إنلاين</th></tr></thead>
+  <tbody>
+    <tr><td><code>div</code> · <code>p</code> · <code>h1</code>–<code>h6</code></td><td><code>span</code> · <code>a</code> · <code>strong</code></td></tr>
+    <tr><td><code>ul</code> · <code>ol</code> · <code>li</code></td><td><code>em</code> · <code>mark</code> · <code>img</code></td></tr>
+    <tr><td><code>section</code> · <code>article</code></td><td><code>code</code> · <code>small</code> · <code>label</code></td></tr>
+  </tbody>
+</table>
+
+<div class="note">الفرق مش في الشكل بس، ده في السلوك: البلوك بيبدأ سطر جديد وبياخد العرض كله، والإنلاين بيكمل في نفس السطر. الإطارين اللي فوق بيوضحوا الفرق.</div>
+
+<h2>ليه يهمك</h2>
+<p>لما تلاقي عنصرين مش راضيين يقفوا جنب بعض، أول سؤال: هما الاتنين بلوك؟ لو أيوه، ده سبب كفاية.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img">
+  <rect width="400" height="300" fill="#e6f7ec"/>
+  <rect x="16" y="16" width="368" height="268" fill="none" stroke="#6bbf8a" stroke-width="4" stroke-dasharray="10 8"/>
+  <text x="200" y="140" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="34" fill="#1f6b45">صورة صغيرة</text>
+  <text x="200" y="188" text-anchor="middle" font-family="Tahoma, sans-serif" font-size="22" fill="#3f7f5f">400 × 300</text>
+</svg>

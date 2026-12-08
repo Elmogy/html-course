@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13 — select و textarea والزرار</title>
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9;margin:0;padding:2rem 1.25rem;background:#f7f7f5;color:#1c1c1c}
+main{max-width:46rem;margin:0 auto;background:#fff;padding:1.75rem;border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h1{font-size:1.5rem;margin:0 0 .5rem;line-height:1.5}
+h2{font-size:1.15rem;margin:2rem 0 .5rem}
+h3{font-size:1.05rem;margin:1.25rem 0 .4rem}
+p{margin:.6rem 0}
+ul,ol{margin:.6rem 0;padding-inline-start:1.4rem}
+li{margin:.25rem 0}
+code{font-family:ui-monospace,Consolas,monospace;background:#f0f0ee;padding:.1rem .3rem;border-radius:4px;font-size:.92em}
+pre{background:#1f2430;color:#e8eaf0;padding:1rem;border-radius:10px;overflow-x:auto;direction:ltr;text-align:left;font-size:.88rem;line-height:1.65}
+pre code{background:none;padding:0;color:inherit;font-size:inherit}
+.note{background:#fff8e6;border-inline-start:4px solid #e0a800;padding:.75rem 1rem;border-radius:8px;margin:1.1rem 0}
+.demo{border:1px dashed #c9c9c4;border-radius:10px;padding:1rem;background:#fbfbfa}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+th,td{border:1px solid #d8d8d3;padding:.5rem .7rem;text-align:start}
+thead th{background:#f2f2ee}
+
+</style>
+</head>
+<body>
+<main>
+<h1>select و textarea والزرار</h1>
+<p>لو الحقل مش سطر واحد، عندك <code>select</code> للاختيار من قائمة، و <code>textarea</code> لكلام طويل.</p>
+
+<h2>النتيجة</h2>
+<form class="demo">
+  <p>
+    <label for="city">المحافظة</label><br>
+    <select id="city" name="city">
+      <option value="">اختار</option>
+      <optgroup label="الدلتا">
+        <option value="cairo">القاهرة</option>
+        <option value="tanta">طنطا</option>
+      </optgroup>
+      <optgroup label="الساحل">
+        <option value="alex" selected>إسكندرية</option>
+        <option value="matruh">مرسى مطروح</option>
+      </optgroup>
+    </select>
+  </p>
+  <p>
+    <label for="note">ملاحظات</label><br>
+    <textarea id="note" name="note" rows="4" placeholder="اكتب ملاحظتك هنا"></textarea>
+  </p>
+  <p>
+    <button type="submit">إرسال</button>
+    <button type="reset">مسح</button>
+    <button type="button">زرار عادي</button>
+  </p>
+</form>
+
+<h2>الكود</h2>
+<pre><code>&lt;select id="city" name="city"&gt;
+  &lt;option value=""&gt;اختار&lt;/option&gt;
+  &lt;optgroup label="الساحل"&gt;
+    &lt;option value="alex" selected&gt;إسكندرية&lt;/option&gt;
+  &lt;/optgroup&gt;
+&lt;/select&gt;
+
+&lt;textarea id="note" name="note" rows="4"&gt;&lt;/textarea&gt;
+
+&lt;button type="submit"&gt;إرسال&lt;/button&gt;
+&lt;button type="reset"&gt;مسح&lt;/button&gt;</code></pre>
+
+<table>
+  <thead><tr><th>الحاجة</th><th>وظيفتها</th></tr></thead>
+  <tbody>
+    <tr><td><code>option</code></td><td>اختيار واحد في القائمة</td></tr>
+    <tr><td><code>optgroup</code></td><td>بيجمّع الاختيارات تحت عنوان</td></tr>
+    <tr><td><code>selected</code></td><td>الاختيار المحدد مبدئيًا</td></tr>
+    <tr><td><code>rows</code></td><td>ارتفاع الـ textarea بعدد سطور</td></tr>
+    <tr><td><code>type="submit"</code></td><td>بيبعت الفورم</td></tr>
+    <tr><td><code>type="reset"</code></td><td>بيرجّع الحقول لحالتها الأصلية</td></tr>
+    <tr><td><code>type="button"</code></td><td>زرار عادي، مش بيعمل حاجة لوحده</td></tr>
+  </tbody>
+</table>
+
+<div class="note">الزرار جوه الفورم من غير <code>type</code> بيبقى <code>submit</code> تلقائيًا. لو مش عايزه يبعت، اكتب <code>type="button"</code> بالنص.</div>
+
+<h2>جرّب بنفسك</h2>
+<ol>
+  <li>دوس "مسح" وشوف كل الحقول رجعت فاضية.</li>
+  <li>ضيف <code>option</code> جديد جوه واحد من الـ <code>optgroup</code>.</li>
+  <li>غيّر <code>rows="4"</code> لـ <code>rows="8"</code> وشوف الصندوق كبر.</li>
+</ol>
+</main>
+</body>
+</html>
